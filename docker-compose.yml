@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: obdz_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: secret
+      POSTGRES_DB: repair_center
+    ports:
+      - "5432:5432"
+    volumes:
+      - obdz_pgdata:/var/lib/postgresql/data
+      - ./:/workspace:ro
+
+volumes:
+  obdz_pgdata:

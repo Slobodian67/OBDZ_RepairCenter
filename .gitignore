@@ -1,0 +1,9 @@
+**/target/
+*.class
+*.log
+.vscode/
+.idea/
+*.iml
+Thumbs.db
+.DS_Store
+.env
